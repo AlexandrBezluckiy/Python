@@ -1,0 +1,5 @@
+BASE_URL = 'https://api.chucknorris.io/jokes'
+RANDOM = '/random'
+CATEGORIES_REQUEST = '/categories'
+BY_CATEGORIES = '/random?category='
+QUERY = '/search?query='
