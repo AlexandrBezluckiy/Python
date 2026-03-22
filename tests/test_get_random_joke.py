@@ -20,7 +20,7 @@ def test_getting_posts():
     with allure.step("Валидируем схему JSON"):
         response.validate_schema_for_joke(Post)
 
-    with allure.step("Проверяем что текст не пустой, выводим текст"):
+    with allure.step("Проверяем что текст не пустой"):
         response.validate_caregories_is_not_epmty()
 
     with allure.step("Проверяем что id шуток не совпадают"):
